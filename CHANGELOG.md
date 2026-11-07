@@ -2,6 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.4.3] - 2026-11-07
+- Support for Nextcloud 36
+
 ## [2.4.2] - 2026-07-01
 - Support for Nextcloud 35
 
@@ -88,6 +91,9 @@ You can now define global renaming rules for a user by placing a `.rename.user.c
 ## [1.0.0] - 2025-02-07
 - Initial release.
 
+[2.4.3]: https://github.com/powerflo/files_autorename/releases/tag/v2.4.3
+[2.4.2]: https://github.com/powerflo/files_autorename/releases/tag/v2.4.2
+[2.4.1]: https://github.com/powerflo/files_autorename/releases/tag/v2.4.1
 [2.4.0]: https://github.com/powerflo/files_autorename/releases/tag/v2.4.0
 [2.3.2]: https://github.com/powerflo/files_autorename/releases/tag/v2.3.2
 [2.3.1]: https://github.com/powerflo/files_autorename/releases/tag/v2.3.1
